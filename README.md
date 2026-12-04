@@ -69,6 +69,7 @@
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0061-rotate-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0061-rotate-list/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,6 +135,7 @@
 | [1901-find-a-peak-element-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [0014-longest-common-prefix](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,6 +185,7 @@
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
