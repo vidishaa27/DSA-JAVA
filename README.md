@@ -20,6 +20,7 @@
 | [0013-roman-to-integer](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0013-roman-to-integer/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0061-rotate-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0061-rotate-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
