@@ -21,12 +21,14 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0020-valid-parentheses/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0234-palindrome-linked-list/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +169,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
