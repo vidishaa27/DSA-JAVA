@@ -75,6 +75,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,6 +143,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,6 +157,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0242-valid-anagram/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
