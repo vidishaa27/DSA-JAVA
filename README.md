@@ -249,6 +249,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0061-rotate-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0061-rotate-list/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
