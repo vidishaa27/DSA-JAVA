@@ -74,6 +74,7 @@
 | [0061-rotate-list](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0061-rotate-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +141,7 @@
 | [0014-longest-common-prefix](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vidishaa27/21-Days-DSA-Challenge/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
